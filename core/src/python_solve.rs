@@ -191,7 +191,7 @@ fn to_numpy<'py>(py: Python<'py>, data: &[f64], shape: &[usize]) -> PyResult<Bou
 /// entries `offset .. offset + len(hands) * len(actions)`, row-major by hand, for its mover. Wherever a profile is
 /// accepted: `None` (the average strategy of the last `solve`/`resolve`), `"uniform"`, `"average"`, `"current"`, or
 /// an array (rows normalised over the legal actions; rows without positive mass become uniform).
-#[pyclass(name = "Window", module = "bbar._core", skip_from_py_object)]
+#[pyclass(name = "Window", module = "bbar._core")]
 pub struct PyWindow {
     pub(crate) w: Window,
     /// Root ranges, local layout, normalised.

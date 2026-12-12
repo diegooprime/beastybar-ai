@@ -290,7 +290,7 @@ fn agent_likelihoods<'py>(
 /// exactly as `Window(..., leaf_ply=L)` does. Rows of player p: one per (node where p moves, possible hand of p there), in
 /// preorder, hands in increasing rank; `encode` gives each row's observation (the real history plus the path inside
 /// the window) and `scatter` maps the rows' action probabilities to strategy entries.
-#[pyclass(name = "WindowTree", module = "bbar._core", skip_from_py_object)]
+#[pyclass(name = "WindowTree", module = "bbar._core")]
 pub struct PyWindowTree {
     t: WindowTree,
 }

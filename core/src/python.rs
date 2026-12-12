@@ -32,7 +32,7 @@ fn named(cards: &[u8]) -> Vec<(&'static str, u8)> {
 }
 
 /// A Beasty Bar game. `Game(start, hands, decks)`: animal names, decks top card first.
-#[pyclass(module = "bbar._core", skip_from_py_object)]
+#[pyclass(module = "bbar._core")]
 #[derive(Clone)]
 pub struct Game {
     pub(crate) state: State,

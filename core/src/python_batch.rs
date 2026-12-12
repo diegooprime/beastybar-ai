@@ -250,7 +250,7 @@ fn chunks<T>(mut buf: &mut [T], lens: impl Iterator<Item = usize>) -> Vec<&mut [
 /// `end(values, out=None)` takes all leaf values in the same layout and runs `ext_end` on every window (values are
 /// checked finite before any window is updated), then, given `out`, the next `begin(out)` in the same pass. Each
 /// window ends exactly as through its own `ext_begin` / `ext_end` with the same values.
-#[pyclass(name = "WindowBatch", module = "bbar._core", skip_from_py_object)]
+#[pyclass(name = "WindowBatch", module = "bbar._core")]
 pub struct PyWindowBatch {
     windows: Vec<Py<PyWindow>>,
     layouts: Vec<Layout>,
